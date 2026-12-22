@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>古生物资料库 · 检索中心</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">🦴</div>
+      <div class="brand-text">
+        <h1>古生物资料库</h1>
+        <div class="sub-text">Paleo KB</div>
+      </div>
+    </div>
+    <div class="nav-group">
+      <div class="nav-title">资料浏览</div>
+      <div class="nav-item active" data-view="all"><span class="ic">📚</span>全部资料<span class="cnt" id="cnt-all">0</span></div>
+      <div class="nav-item" data-view="live"><span class="ic">⚡</span>最新动态<span class="cnt" id="cnt-live">0</span></div>
+      <div class="nav-item" data-view="文献出版"><span class="ic">📄</span>文献出版<span class="cnt" id="cnt-文献出版">0</span></div>
+      <div class="nav-item" data-view="动态发现"><span class="ic">🔬</span>动态发现<span class="cnt" id="cnt-动态发现">0</span></div>
+      <div class="nav-item" data-view="标本馆藏"><span class="ic">🦴</span>标本馆藏<span class="cnt" id="cnt-标本馆藏">0</span></div>
+      <div class="nav-item" data-view="数据方法"><span class="ic">💾</span>数据方法<span class="cnt" id="cnt-数据方法">0</span></div>
+      <div class="nav-item" data-view="课程科普"><span class="ic">🎓</span>课程科普<span class="cnt" id="cnt-课程科普">0</span></div>
+    </div>
+    <div class="nav-group">
+      <div class="nav-title">资源导航</div>
+      <div class="nav-item" data-view="docs"><span class="ic">🗂️</span>资料库文档<span class="cnt" id="cnt-docs">0</span></div>
+      <div class="nav-item" data-view="sites"><span class="ic">🌐</span>权威官网<span class="cnt" id="cnt-sites">0</span></div>
+    </div>
+    <div class="sidebar-foot">
+      数据快照：2026-12-18<br>
+      数据本地存储 · 离线可用<br>
+      D:\PaleoKB\app\data
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div class="topbar-head">
+        <div>
+          <div class="eyebrow">VERTEBRATE PALEONTOLOGY &amp; PALEOANTHROPOLOGY</div>
+          <div class="page-title" id="pageTitle">全部资料</div>
+          <div class="page-sub" id="pageSub">古脊椎动物与古人类 · 本地检索</div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="num" id="stat-records">0</div><div class="lbl">资料条目</div></div>
+          <div class="stat"><div class="num" id="stat-docs">0</div><div class="lbl">资料库文档</div></div>
+          <div class="stat"><div class="num" id="stat-sites">0</div><div class="lbl">权威站点</div></div>
+        </div>
+      </div>
+      <div class="search-wrap">
+        <div class="search-box">
+          <span class="s-ic">🔍</span>
+          <input type="text" id="searchInput" placeholder="搜索标题、来源、摘要… 例如：恐龙、丹尼索瓦、PBDB、古人类、CT">
+          <span class="clear" id="clearBtn">✕</span>
+        </div>
+        <button class="btn" id="syncBtn" title="从权威官网拉取最新资料">⬇ 联网同步</button>
+        <button class="btn" id="themeBtn" title="切换主题">🌙 主题</button>
+      </div>
+      <div class="sync-bar" id="syncBar">
+        <span class="sync-dot" id="syncDot"></span>
+        <span id="syncText">离线快照模式 · 点击"联网同步"获取最新资料</span>
+        <span class="sync-actions" id="syncActions"></span>
+      </div>
+    </div>
+
+    <div class="filters" id="filters">
+      <span class="filter-label">筛选</span>
+      <div class="chip active" data-cat="all">全部</div>
+      <div class="chip" data-cat="文献出版">文献出版</div>
+      <div class="chip" data-cat="动态发现">动态发现</div>
+      <div class="chip" data-cat="标本馆藏">标本馆藏</div>
+      <div class="chip" data-cat="数据方法">数据方法</div>
+      <div class="chip" data-cat="课程科普">课程科普</div>
+      <span class="result-count" id="resultCount"></span>
+    </div>
+
+    <div class="content" id="content"></div>
+  </main>
+</div>
+
+<div class="reader-overlay" id="readerOverlay">
+  <div class="reader" id="reader"></div>
+</div>
+
+<script src="data/data.js"></script>
+<script src="renderer.js"></script>
+</body>
+</html>
