@@ -1,0 +1,247 @@
+{
+  "lastSync": "2026-12-18T08:49:50.200Z",
+  "sources": {
+    "ok": [
+      {
+        "name": "IVPP 科研进展",
+        "count": 15
+      },
+      {
+        "name": "SVP 新闻",
+        "count": 9
+      },
+      {
+        "name": "PBDB API",
+        "count": 1
+      }
+    ],
+    "fail": []
+  },
+  "records": [
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "早期肉鳍鱼类脑颅研究揭示垂体演化新线索",
+      "date": "2026-12-18",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202612/t20261218_8327070.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "政和动物群秀美大溪鳄（Daxisuchus bellus）上线了",
+      "date": "2026-12-18",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202612/t20261218_8326806.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "利用磁化率各向异性校正倾斜岩心，重建渭河盆地晚新生代磁性地层",
+      "date": "2026-12-17",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202612/t20261217_8326406.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "DeepBone团队助力广东省地调院揭示沟鳞鱼形态与演化格局",
+      "date": "2026-12-16",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202612/t20261216_8325872.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "我国中部秦岭南麓发现150万年前的旧石器制品",
+      "date": "2026-12-09",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202612/t20261209_8323350.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "相近体型，不同生长节律：辽西鹦鹉嘴龙骨组织研究取得新进展",
+      "date": "2026-12-08",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202612/t20261208_8322682.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "似羊非羊：柴达木盆地晚中新世托素羊的再研究",
+      "date": "2026-12-04",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202612/t20261204_8320738.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "骨骼里的“成长档案”：侏罗纪哺乳动物已有不同的育幼策略",
+      "date": "2026-12-03",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202612/t20261202_8319475.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "特化之路：中国发现乌米兽属一新种",
+      "date": "2026-12-02",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202612/t20261201_8318697.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "东亚中更新世晚期人类下颌骨形态变异及其对丹尼索瓦人的启示",
+      "date": "2026-12-02",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202612/t20261201_8318291.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "山西榆社早更新世转角羚羊新材料及其分类学意义",
+      "date": "2026-11-30",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202611/t20261130_8318062.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "日本最古老的下孔类化石——日本西部的三叠纪二齿兽类",
+      "date": "2026-11-27",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202611/t20261127_8317323.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "中国南方发现中晚更新世丹尼索瓦人和未知古人类支系",
+      "date": "2026-11-26",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202611/t20261124_8314095.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "散落却清晰的“拼图”：新化石揭示反鸟类保留原始恐龙腭部与“不动”头骨",
+      "date": "2026-11-25",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202611/t20261125_8315979.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "中科院古脊椎动物与古人类研究所 IVPP",
+      "title": "密林深处——崇左岜仙洞、那线洞新发现直立人化石为破解中国人类演化关键谜题再添力证",
+      "date": "2026-11-19",
+      "summary": "",
+      "url": "https://www.ivpp.ac.cn/xwdt/kyjz/202611/t20261117_8310172.html",
+      "category": "动态发现",
+      "origin": "ivpp"
+    },
+    {
+      "source": "Society of Vertebrate Paleontology (SVP)",
+      "title": "SVP Sends Letter of Support to AChP",
+      "date": "",
+      "summary": "",
+      "url": "https://vertpaleo.org/svp-sends-letter-of-support-to-achp/",
+      "category": "动态发现",
+      "origin": "svp"
+    },
+    {
+      "source": "Society of Vertebrate Paleontology (SVP)",
+      "title": "SVP Sues the Trump Administration for Shrinking Bears Ears National Monument",
+      "date": "",
+      "summary": "",
+      "url": "https://vertpaleo.org/svp-sues-the-trump-administration-for-shrinking-bears-ears-national-monument/",
+      "category": "动态发现",
+      "origin": "svp"
+    },
+    {
+      "source": "Society of Vertebrate Paleontology (SVP)",
+      "title": "SVP 2026 Election Results",
+      "date": "",
+      "summary": "",
+      "url": "https://vertpaleo.org/svp-2026-election-results/",
+      "category": "动态发现",
+      "origin": "svp"
+    },
+    {
+      "source": "Society of Vertebrate Paleontology (SVP)",
+      "title": "Call to Action  Comment on OMB’s Proposed Overhaul of Federal Grant Regulations",
+      "date": "",
+      "summary": "",
+      "url": "https://vertpaleo.org/call-to-action-comment-on-ombs-proposed-overhaul-of-federal-grant-regulations/",
+      "category": "动态发现",
+      "origin": "svp"
+    },
+    {
+      "source": "Society of Vertebrate Paleontology (SVP)",
+      "title": "Town Hall Event Details SVP’s Ethics Policies and Procedures",
+      "date": "",
+      "summary": "",
+      "url": "https://vertpaleo.org/town-hall-event-details-svps-ethics-policies-and-procedures/",
+      "category": "动态发现",
+      "origin": "svp"
+    },
+    {
+      "source": "Society of Vertebrate Paleontology (SVP)",
+      "title": "SVP’s comments on BLM’s proposed oil and gas lease sale in Utah",
+      "date": "",
+      "summary": "",
+      "url": "https://vertpaleo.org/svps-comments-on-blms-proposed-oil-and-gas-lease-sale-in-utah/",
+      "category": "动态发现",
+      "origin": "svp"
+    },
+    {
+      "source": "Society of Vertebrate Paleontology (SVP)",
+      "title": "Release of SVP Mitigation Paleontology Guidelines",
+      "date": "",
+      "summary": "",
+      "url": "https://vertpaleo.org/release-of-svp-mitigation-paleontology-guidelines/",
+      "category": "动态发现",
+      "origin": "svp"
+    },
+    {
+      "source": "Society of Vertebrate Paleontology (SVP)",
+      "title": "SVP 2025 Election Results",
+      "date": "",
+      "summary": "",
+      "url": "https://vertpaleo.org/svp-2025-election-results/",
+      "category": "动态发现",
+      "origin": "svp"
+    },
+    {
+      "source": "Society of Vertebrate Paleontology (SVP)",
+      "title": "SVP sends a letter to the AMNH concerning the Stegosaurus specimen known as “Apex”",
+      "date": "",
+      "summary": "",
+      "url": "https://vertpaleo.org/svp-sends-a-letter-to-the-amnh-concerning-the-stegosaurus-specimen-known-as-apex/",
+      "category": "动态发现",
+      "origin": "svp"
+    },
+    {
+      "source": "Paleobiology Database (PBDB)",
+      "title": "PBDB 实时数据：Aves（Lutetian）",
+      "date": "2026-12-18",
+      "summary": "出现记录 occ:41524，经度 -1.166667、纬度 51.083332，年代 Lutetian。通过 PBDB 官方 API 实时获取。",
+      "url": "https://paleobiodb.org/navigator/",
+      "category": "数据方法",
+      "origin": "pbdb"
+    }
+  ]
+}
