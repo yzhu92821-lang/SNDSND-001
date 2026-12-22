@@ -1,0 +1,39 @@
+{
+  "name": "paleo-kb",
+  "version": "1.0.0",
+  "description": "古脊椎动物与古人类资料库 · 本地桌面检索程序（便携版）",
+  "main": "main.js",
+  "author": "PaleoKB",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.paleokb.app",
+    "productName": "PaleoKB",
+    "publish": null,
+    "compression": "normal",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "portable",
+      "icon": "assets/icon.ico",
+      "artifactName": "PaleoKB.exe"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "fetcher.js",
+      "index.html",
+      "renderer.js",
+      "styles.css",
+      "assets/**/*",
+      "data/**/*"
+    ]
+  },
+  "devDependencies": {
+    "electron": "28.3.3",
+    "electron-builder": "24.13.3"
+  }
+}
